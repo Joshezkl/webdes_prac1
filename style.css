@@ -1,0 +1,349 @@
+:root {
+	--p: #16284C;
+	--s: #344E82;
+	--w: #FFFFFF;
+	--w1: #f3ffff;
+	--b: black;
+	--bl: #4f4f4f;
+}
+
+* {
+	padding: 0;
+	margin: 0;
+	box-sizing: border-box;
+	text-decoration: none;
+	font-family: 'Arial'
+}
+
+.grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+	gap: clamp(1rem, 2vw, 2rem);
+	place-items: center;
+}
+
+.flex {
+	display: flex;
+}
+
+.flex-c {
+	flex-direction: column;
+}
+
+.jc-sb {
+	justify-content: space-between;
+}
+
+.js-c {
+	justify-content: center;
+}
+
+.ai-c {
+	align-items: center;
+}
+
+.ai-s {
+	align-items: start;
+}
+
+
+.m1 {
+	margin: 1rem;
+}
+
+.m2 {
+	margin: 2rem;
+}
+
+.m3 {
+	margin: 3rem;
+}
+
+.m4 {
+	margin: clamp(2rem, 4vw, 4rem);
+}
+
+.p1 {
+	padding: 1rem;
+}
+
+.p2 {
+	padding: 2rem;
+}
+
+.p3 {
+	padding: 3rem;
+}
+
+.p4 {
+	padding: clamp(2rem, 4vw, 4rem);
+}
+
+.g1 {
+	gap: 1rem;
+}
+
+.g2 {
+	gap: 2rem;
+}
+
+.g3 {
+	gap: clamp(1rem, 2vw, 3rem);
+}
+
+.mt1 {
+	margin-top: 1rem;
+}
+
+.mt2 {
+	margin-top: 2rem;
+}
+
+.mt3 {
+	margin-top: 3rem;
+}
+
+.text {
+	font-size: 1rem;
+	color: var(--bl);
+}
+
+.title {
+	font-size: clamp(1rem, 4vw, 3rem);
+	font-weight: 700;
+	color: var(--b);
+}
+
+.subtitle {
+	font-size: clamp(1rem, 2.5vw, 2rem);
+	font-weight: 500;
+	color: var(--bl);
+}
+
+.white {
+	color: var(--w);
+}
+
+.ta-j {
+	text-align: justify;
+}
+
+.cta {
+	background-color: var(--p);
+	color: var(--w);
+	font-weight: 600;
+	border-radius: 12px;
+	padding: 1rem 2rem;
+	text-wrap: nowrap;
+	cursor: pointer;
+}
+
+.cta-light {
+	color: var(--p);
+	font-weight: 600;
+	border-radius: 12px;
+	border: 2px solid var(--p);
+	padding: 1rem 2rem;
+}
+
+.logo {
+	width: 3rem;
+}
+
+header .title {
+	font-size: clamp(2rem, 4vw, 4rem);
+	font-weight: 700;
+	color: var(--b);
+}
+
+.title span {
+	color: var(--s);
+}
+
+body {
+	width: 100%;
+}
+
+nav {
+	position: fixed;
+	left: 0;
+	top: 0;
+	
+	width: 100%;
+	padding: 1rem 10%;
+	background: var(--w);
+}
+
+.link {
+	color: var(--b);
+	font-weight: 500;
+}
+
+header {
+	width: 100%;
+	height: 100dvh;
+	padding: 0 10%;
+	padding: 0 10%;
+	background-image: url('./images/sd.png');
+	background-size: cover;
+	background-repeat: no-repeat;
+	background-position: center;
+}
+
+.illustration {
+	width: 100%;
+	height: 80%;
+	object-fit: fill;
+}
+
+#home {
+	margin-top: 3%;
+}
+
+#about-us {
+	padding-top: 3%;
+	padding-inline: 10%;
+	
+	height: 100vh;
+	width: 100%;
+	
+	background: var(--w1);
+}
+
+.logo-illustration {
+	width: 100%;
+	height: 100%;
+	object-fit: contain;
+}
+
+#main-content {
+	width: 100%;
+	height: 15%;
+}
+
+.highlights {
+	gap: 0;
+}
+
+.card {
+	padding: 1rem;
+	width: 100%;
+	height: 300px;
+	
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	flex-direction: column;
+	font-size: clamp(1rem, 2vw, 1.2rem);
+	font-weight: 600;
+	
+	img {
+		width: 50%;
+	}
+}
+
+.w {
+	width: 100%;
+}
+
+.card:nth-child(1),
+.card:nth-child(3),
+.card:nth-child(6),
+.card:nth-child(8) {
+	background: var(--p);
+	color: var(--w);
+}
+
+.card:nth-child(2),
+.card:nth-child(4),
+.card:nth-child(5),
+.card:nth-child(7) {
+	background: var(--w);
+	color: var(--p);
+}
+
+.comp-header {
+	width: 100%;
+	padding: 2rem 10%;
+	background: var(--w1);
+}
+
+
+.content {
+	height: auto;
+	width: 100%;
+	padding: 10%;
+	
+	background-image: url('./images/3rd bg.png');
+	background-size: cover;
+	background-repeat: no-repeat;
+	background-position: center;
+}
+
+.contents {
+	flex-wrap: wrap;
+	.content-card {
+		margin-top: 7%;
+		background: #344E82;
+		padding: 1rem;
+		border-radius: 1rem;
+		flex: 1;
+		
+		img {
+			width: 3rem;
+			margin-bottom: 2rem;
+		}
+	}
+}
+
+.light {
+	color: var(--w);
+}
+
+@media (max-width: 540px) {
+	.link {
+		display: none;
+	}
+	
+	header {
+		display: flex !important;
+		flex-direction: column-reverse !important;
+		justify-content: center;
+		align-items: center;
+		
+		text-align: center;
+	}
+	
+	.illustration, .logo-illustration {
+		width: 100%;
+		height: 100%;
+	}
+	
+	.mai-c {
+		justify-content: center;
+		align-items: center;
+	}
+	
+	.img-container {
+		width: 100%;
+		height: 100%;
+		display: flex !important;
+		align-items: center !important;
+		justify-content: center !important;
+	}
+	
+	#about-us {
+		flex-wrap: wrap;
+		
+		> * {
+			width: 100%;
+			height: 50%;
+		}
+		
+		img {
+			width: 100%;
+			height: 100%;
+			object-fit: fill;
+		}
+	}
+} 
